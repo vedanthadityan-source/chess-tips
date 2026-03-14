@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>The Eternal – Chess Tips</title>
+<style>
+  body {
+    margin: 0;
+    background: #1a2433;
+    font-family: Georgia, serif;
+  }
+  .marquee-y {
+    overflow: hidden;
+    height: 80px;
+  }
+  .marquee-y-inner {
+    display: inline-flex;
+    flex-direction: column;
+    animation: marquee-y 6s linear infinite; /* fast */
+  }
+  @keyframes marquee-y {
+    0%   { transform: translateY(0); }
+    100% { transform: translateY(-50%); }
+  }
+</style>
+</head>
+<body>
+<div class="marquee-y">
+  <div class="marquee-y-inner">
+    <div style="font-size: 13px; color: #d8eaf4; padding: 8px 10px; margin-bottom: 6px; background: #17202d; border-left: 2px solid #e8843a;">
+      <span style="font-size: 10px; letter-spacing: 2px; text-transform: uppercase; color: #e8843a; display: block; margin-bottom: 4px;">Opening</span>
+      Control the center early — place pawns on e4/d4 or e5/d5.
+    </div>
+    <div style="font-size: 13px; color: #d8eaf4; padding: 8px 10px; margin-bottom: 6px; background: #17202d; border-left: 2px solid #4a88b8;">
+      <span style="font-size: 10px; letter-spacing: 2px; text-transform: uppercase; color: #9ab8cc; display: block; margin-bottom: 4px;">Endgame</span>
+      Activate your king — it becomes a powerful attacking piece.
+    </div>
+    <div style="font-size: 13px; color: #d8eaf4; padding: 8px 10px; margin-bottom: 6px; background: #17202d; border-left: 2px solid #e8843a;">
+      <span style="font-size: 10px; letter-spacing: 2px; text-transform: uppercase; color: #e8843a; display: block; margin-bottom: 4px;">Tactics</span>
+      Always look for forks, pins, and skewers before moving.
+    </div>
+    <div style="font-size: 13px; color: #d8eaf4; padding: 8px 10px; margin-bottom: 6px; background: #17202d; border-left: 2px solid #4a88b8;">
+      <span style="font-size: 10px; letter-spacing: 2px; text-transform: uppercase; color: #9ab8cc; display: block; margin-bottom: 4px;">Mindset</span>
+      When ahead, trade pieces. When behind, keep complexity.
+    </div>
+    <div style="font-size: 13px; color: #d8eaf4; padding: 8px 10px; margin-bottom: 6px; background: #17202d; border-left: 2px solid #e8843a;">
+      <span style="font-size: 10px; letter-spacing: 2px; text-transform: uppercase; color: #e8843a; display: block; margin-bottom: 4px;">Castling</span>
+      Castle early to protect your king and connect your rooks.
+    </div>
+    <div style="font-size: 13px; color: #d8eaf4; padding: 8px 10px; margin-bottom: 6px; background: #17202d; border-left: 2px solid #4a88b8;">
+      <span style="font-size: 10px; letter-spacing: 2px; text-transform: uppercase; color: #9ab8cc; display: block; margin-bottom: 4px;">Pawns</span>
+      Doubled pawns are weak — avoid them unless you get compensation.
+    </div>
+  </div>
+</div>
+</body>
+</html>
